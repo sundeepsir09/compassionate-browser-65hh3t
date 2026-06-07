@@ -1,0 +1,11 @@
+.tenure {
+  width: 4rem;
+  padding: 0.6rem 1.2rem;
+  border-radius: 15% 15% 15% 15%;
+  font-size: 1rem;
+}
+
+.selected {
+  background-color: rgb(34, 146, 243);
+  color: white;
+}

@@ -1,0 +1,6 @@
+.label {
+  /* border: 1px solid red; */
+  text-decoration: underline;
+  text-align: left;
+  padding: 0.5rem;
+}
